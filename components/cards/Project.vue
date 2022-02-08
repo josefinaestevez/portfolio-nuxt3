@@ -6,10 +6,11 @@
 	>
 		<div :class="[isReverse ? 'right-0 border-l' : 'left-0', 'md:absolute md:w-8/12 md:h-full']">
 			<!-- img -->
+			<!-- previously is on hover change to gif :src="hovered ? projectDetails.gifUrl : projectDetails.imageUrl" -->
 			<img
-				:src="hovered ? projectDetails.gifUrl : projectDetails.imageUrl"
+				:src="projectDetails.imageUrl"
 				alt="project image"
-				class="w-full h-full object-cover"
+				class="w-full h-full object-cover object-top"
 				:class="hovered ? '' : 'grayscale'"
 				loading="lazy"
 			/>
