@@ -2,18 +2,13 @@
 const hobbies = [
   {
     title: 'Music',
-    text: 'Producing electronic music and DJing are my creative outlets, where I experiment with beats and sounds.',
+    text: 'DJing and studying music production are my creative outlets, where I experiment with beats and sounds.',
     classBg: 'bg-music',
   },
   {
-    title: 'Veggie Food',
-    text: 'Cooking and discovering delicious vegetarian dishes that are both healthy and satisfying.',
-    classBg: 'bg-veggie',
-  },
-  {
-    title: 'Family and Friends',
-    text: 'Spending quality time with loved ones, sharing laughs, and creating unforgettable memories.',
-    classBg: 'bg-family',
+    title: 'Tarot & Astrology',
+    text: 'Using tarot and astrology as tools for reflection, and building side projects around them, like Veyra and Phase.',
+    classBg: 'bg-tarot',
   },
   {
     title: 'Travel',
@@ -65,7 +60,7 @@ const timeline = [
     location: 'Barcelona, Spain',
     companyName:
       "<a href='https://www.bmat.com/' target='_blank'>BMAT Music Innovators</a>",
-    duration: 'May 2019 - May 2022',
+    duration: 'May 2019 - April 2022',
     jobScope: [
       'Partnered with the VP to define project priorities and steer the team toward successful execution.',
       'Led the technical design and development of real-time data applications for the music industry, serving clients like record labels and music publishers.',
@@ -86,7 +81,7 @@ const timeline = [
     logoBorderColor: '#7303C0',
     companyName:
       "DevsAr (Acquired after by <a href='https://www.ripio.com/' target='_blank'>Ripio</a>)",
-    duration: 'April 2016 - July 2019',
+    duration: 'April 2016 - April 2019',
     jobScope: [
       'Delivered diverse projects, including Torchweb (a platform for molecular design) and Find Your Trainer (a fitness marketplace).',
       'Worked directly with clients to define requirements and provide tailored solutions.',
