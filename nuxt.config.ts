@@ -1,5 +1,7 @@
 import { defineNuxtConfig } from 'nuxt/config'
 
+const SITE_URL = process.env.NUXT_PUBLIC_SITE_URL || 'https://josefinaestevez.netlify.app'
+
 // https://v3.nuxtjs.org/docs/directory-structure/nuxt.config
 export default defineNuxtConfig({
   app: {
@@ -31,8 +33,8 @@ export default defineNuxtConfig({
           content: 'Web Developer Portfolio | Josefina Estevez',
         },
         {
-          property: 'og:site',
-          content: 'https://www.josefinaestevez.com/',
+          property: 'og:url',
+          content: `${SITE_URL}/`,
         },
         {
           property: 'og:title',
@@ -46,7 +48,7 @@ export default defineNuxtConfig({
         // sharing thumbmail img
         {
           property: 'og:image',
-          content: 'https://www.josefinaestevez.com/favicon-bw.png', ///favicon-wb.png
+          content: `${SITE_URL}/profile-pics/profile.webp`,
         },
         // google site verification
         // {
@@ -71,6 +73,7 @@ export default defineNuxtConfig({
   runtimeConfig: {
     public: {
       NUXT_GTM_ID: process.env.NUXT_GTM_ID,
+      siteUrl: SITE_URL,
     },
   },
 

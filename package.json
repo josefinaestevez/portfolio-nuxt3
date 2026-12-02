@@ -3,7 +3,7 @@
   "name": "josefinaestevez-porfolio",
   "author": {
     "name": "Josefina Estevez",
-    "url": "https://josefinaestevez.com/"
+    "url": "https://josefinaestevez.netlify.app/"
   },
   "scripts": {
     "dev": "nuxi dev",

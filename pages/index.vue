@@ -1,4 +1,5 @@
 <script setup>
+const { siteUrl } = useRuntimeConfig().public
 const jsonLd = {
   '@context': 'https://schema.org/',
   '@type': 'WebSite',
@@ -7,12 +8,12 @@ const jsonLd = {
     '@type': 'Person',
     '@id': '#josefinaestevez',
   },
-  url: 'https://www.josefinaestevez.com/',
+  url: `${siteUrl}/`,
   description:
-    "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Software Engineer based in Barcelona, Spain.",
+    "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Senior Software Engineer based in Barcelona, Spain, building AI products and product-driven web applications.",
   keywords:
-    'Web Developer, Front End Developer, Frontend Developer, Senior Web Developer, Software Developer, Software Engineer',
-  image: 'https://www.josefinaestevez.com/profile-pics/profile.webp',
+    'Software Engineer, Senior Software Engineer, AI Engineer, Full Stack Developer, Web Developer',
+  image: `${siteUrl}/profile-pics/profile.webp`,
 }
 const personJson = {
   '@context': 'https://schema.org/',
@@ -20,7 +21,7 @@ const personJson = {
   '@id': '#josefinaestevez',
   name: 'Josefina Estevez',
   email: 'josefinaestevez91@gmail.com',
-  url: 'https://www.josefinaestevez.com/',
+  url: `${siteUrl}/`,
 }
 useHead({
   script: [
