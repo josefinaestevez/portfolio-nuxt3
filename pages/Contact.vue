@@ -11,8 +11,8 @@ useHead({
       content: 'Web Developer Portfolio | Contact',
     },
     {
-      property: 'og:site',
-      content: 'https://www.josefinaestevez.com/contact',
+      property: 'og:url',
+      content: `${useRuntimeConfig().public.siteUrl}/contact`,
     },
   ],
 })

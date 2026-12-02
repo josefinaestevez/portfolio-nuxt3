@@ -111,8 +111,8 @@ useHead({
       content: 'Web Developer Portfolio | Skills',
     },
     {
-      property: 'og:site',
-      content: 'https://www.josefinaestevez.com/skills',
+      property: 'og:url',
+      content: `${useRuntimeConfig().public.siteUrl}/skills`,
     },
   ],
 })

@@ -126,8 +126,8 @@ const timeline = [
 useHead({
   meta: [
     {
-      property: 'og:site',
-      content: 'https://www.josefinaestevez.com/about',
+      property: 'og:url',
+      content: `${useRuntimeConfig().public.siteUrl}/about`,
     },
   ],
 })
