@@ -3,12 +3,16 @@
     <h2>Favourite Activities</h2>
     <div class="hobby-grid">
       <CardsHobby
-        v-for="item in hobbies"
-        :key="item"
+        v-for="(item, index) in hobbies"
+        :key="item.title"
         :title="item.title"
         :content="item.text"
         :class-bg="item.classBg"
         class="relative"
+        :class="{
+          'md:col-span-2':
+            hobbies.length % 2 === 1 && index === hobbies.length - 1,
+        }"
       />
     </div>
   </section>
