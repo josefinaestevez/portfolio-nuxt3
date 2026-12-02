@@ -24,10 +24,33 @@ const hobbies = [
 
 const timeline = [
   {
+    companyName:
+      "<a href='https://www.nan-labs.com/' target='_blank'>NaNLABS</a>, full-time with <a href='https://machineandfolk.com/' target='_blank'>Machine &amp; Folk</a>",
+    jobTitle: 'Senior Software Engineer',
+    location: 'Barcelona, Spain (Remote)',
+    duration: 'October 2025 - Present',
+    jobScope: [
+      'Machine & Folk is a boutique AI consultancy. I work full-time in its small product team, taking AI products from prototype to production for a global consumer-goods enterprise.',
+      'AI business-intelligence platform: full-stack engineer on a Next.js/TypeScript platform where a Claude-based agent answers commercial questions over retail sales data. Worked on the agent, its evaluation tooling, reports and data features.',
+      "Enterprise integration: worked on making the platform production-ready for the client, including Microsoft Entra sign-in for background jobs, read-only safeguards on database queries, and routing LLM calls through the client's AI gateway.",
+      'AI compliance reviewer: built the evaluation runner and human-review screens for a product that checks marketing content against regulatory documents and produces traceable findings for sign-off.',
+      'Data and internal tools: wrote PySpark pipelines that load retailer sales data, and built a Slack bot with memory and meeting-transcript features for a delivery-insights tool.',
+    ],
+    techStack: [
+      'TypeScript',
+      'Next.js',
+      'React',
+      'Node.js',
+      'PostgreSQL',
+      'Claude API',
+      'Python',
+    ],
+  },
+  {
     logo: '/work/block-white.gif',
     companyName:
       "<a class='underline-offset-2' href='https://tidal.com/' target='_blank'>TIDAL</a> (<a href='https://block.xyz/' target='_blank'>Block</a>)",
-    jobTitle: 'Senior Software Engineer → Level 6 Engineer',
+    jobTitle: 'Senior Software Engineer (L5 → L6)',
     location: 'Barcelona, Spain (Remote)',
     duration: 'May 2022 - December 2024',
     jobScope: [
@@ -63,7 +86,7 @@ const timeline = [
     logoBorderColor: '#7303C0',
     companyName:
       "DevsAr (Acquired after by <a href='https://www.ripio.com/' target='_blank'>Ripio</a>)",
-    duration: 'May 2016 - July 2019',
+    duration: 'April 2016 - July 2019',
     jobScope: [
       'Delivered diverse projects, including Torchweb (a platform for molecular design) and Find Your Trainer (a fitness marketplace).',
       'Worked directly with clients to define requirements and provide tailored solutions.',
@@ -123,13 +146,12 @@ useHead({
         <section>
           <h2>About</h2>
           <p class="mt-2">
-            I'm a frontend/fullstack developer who loves making things work and
-            making them make sense. I’ve spent the last few years building web
-            applications, microservices, and internal libraries — but also
-            helping teams stay aligned, scoping features, and keeping projects
-            moving.I’ve spent the last few years building web applications,
-            microservices, and internal libraries — but also helping teams stay
-            aligned, scoping features, and keeping projects moving.
+            I'm a senior software engineer with 11+ years of experience who
+            loves making things work and making them make sense. I’ve built web
+            applications, microservices, and data platforms across music tech,
+            and I now build AI products — LLM agents, evaluation tooling, and
+            the platforms around them. Along the way I’ve also helped teams stay
+            aligned, scoped features, and kept projects moving.
           </p>
           <p class="mt-2">
             I enjoy roles where I can code, lead, support product decisions, and
@@ -140,17 +162,17 @@ useHead({
 
           <div class="flex gap-10 mt-2 pl-3">
             <ul>
-              <li>JavaScript</li>
               <li>TypeScript</li>
-              <li>Vue.js</li>
-              <li>Nuxt</li>
+              <li>JavaScript</li>
+              <li>React / Next.js</li>
+              <li>Vue.js / Nuxt</li>
               <li>Node.js</li>
             </ul>
             <ul>
-              <li>Jest</li>
-              <li>Vitest</li>
               <li>Python</li>
-              <li>Django</li>
+              <li>Claude API &amp; LLM agents</li>
+              <li>PostgreSQL</li>
+              <li>Jest / Vitest / Playwright</li>
               <li>
                 And a healthy dose of debugging, testing, and documentation :)
               </li>

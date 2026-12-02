@@ -16,14 +16,14 @@ export default defineNuxtConfig({
         {
           name: 'description',
           content:
-            "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Front-End Web Developer based in Kuala Lumpur, Malaysia. Currently focused on developing website using Vue and React. Checkout my projects and github repositories",
+            "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Senior Software Engineer based in Barcelona, Spain, building AI products and product-driven web applications. Check out my experience and projects.",
         },
         { name: 'format-detection', content: 'telephone=no' },
         { property: 'author', content: 'Josefina Estevez' },
         {
           name: 'keywords',
           content:
-            'Web Developer, Front End Developer, Frontend Developer, Junior Web Developer, Software Developer, Software Engineer, Josefina Estevez',
+            'Web Developer, Front End Developer, Frontend Developer, Software Developer, Software Engineer, Senior Software Engineer, AI Engineer, Josefina Estevez',
         },
         // social meta tags
         {
@@ -41,7 +41,7 @@ export default defineNuxtConfig({
         {
           property: 'og:description',
           content:
-            "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Front-End Web Developer based in Kuala Lumpur, Malaysia. Currently focused on developing website using Vue and React. Checkout my projects and github repositories",
+            "Personal Portfolio Website. Hi, I am Josefina Estevez. I'm a Senior Software Engineer based in Barcelona, Spain, building AI products and product-driven web applications. Check out my experience and projects.",
         },
         // sharing thumbmail img
         {
