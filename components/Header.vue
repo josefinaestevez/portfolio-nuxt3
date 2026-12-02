@@ -56,8 +56,8 @@ const introObj = ref({
 })
 const intro = [
   'Josefina Estevez',
-  'Software Engineer',
-  'I’ve spent the last few years building web applications, microservices, and internal libraries — but also helping teams stay aligned, scoping features, and keeping projects moving.',
+  'Senior Software Engineer',
+  'I build AI products and product-driven web applications — and help teams stay aligned, scope features, and keep projects moving.',
 ]
 
 const addColumns = () => {
