@@ -3,4 +3,4 @@ Allow: /
 Disallow: /mailto:josefinaestevez91@gmail.com
 Disallow: /resume/CV_2025.pdf
 
-Sitemap: http://www.josefinaestevez.com/sitemap.xml
+Sitemap: https://josefinaestevez.netlify.app/sitemap.xml

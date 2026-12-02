@@ -130,8 +130,8 @@ useHead({
       content: 'Web Developer Portfolio | Feedback',
     },
     {
-      property: 'og:site',
-      content: 'https://www.josefinaestevez.com/feedback',
+      property: 'og:url',
+      content: `${useRuntimeConfig().public.siteUrl}/feedback`,
     },
   ],
 })

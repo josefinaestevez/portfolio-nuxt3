@@ -89,8 +89,8 @@ useHead({
       content: 'Web Developer Portfolio | Personal Projects',
     },
     {
-      property: 'og:site',
-      content: 'https://www.josefinaestevez.com/projects',
+      property: 'og:url',
+      content: `${useRuntimeConfig().public.siteUrl}/projects`,
     },
   ],
 })
