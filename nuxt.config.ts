@@ -1,6 +1,7 @@
 import { defineNuxtConfig } from 'nuxt/config'
 
-const SITE_URL = process.env.NUXT_PUBLIC_SITE_URL || 'https://josefinaestevez.netlify.app'
+const SITE_URL =
+  process.env.NUXT_PUBLIC_SITE_URL || 'https://josefinaestevez.netlify.app'
 
 // https://v3.nuxtjs.org/docs/directory-structure/nuxt.config
 export default defineNuxtConfig({
@@ -67,7 +68,7 @@ export default defineNuxtConfig({
   },
 
   build: {
-    transpile: ['gsap', '@headlessui/vue', '@heroicons/vue'],
+    transpile: ['@heroicons/vue'],
   },
 
   runtimeConfig: {

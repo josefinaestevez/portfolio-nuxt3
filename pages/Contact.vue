@@ -19,8 +19,6 @@ useHead({
 </script>
 <template>
   <NuxtLayout name="default">
-    <div>
-      <Contact id="contact" />
-    </div>
+    <Contact id="contact" />
   </NuxtLayout>
 </template>

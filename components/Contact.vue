@@ -1,52 +1,68 @@
-<template>
-  <section class="contact-section">
-    <div class="contact-section-width">
-      <div>
-        <div class="img-container">
-          <div>
-            <img
-              src="/undraw_personal_email.svg"
-              alt="personal email svg"
-              width="890"
-              height="730"
-            />
-          </div>
-        </div>
-        <div class="details-cta-container">
-          <div>
-            <h2>Get in touch with me</h2>
-            <p v-if="isSeeking">
-              I'm currently seeking opportunities to work with companies that
-              can improve my skills not just in tech but also to be able to
-              learn to lead and teach others. If I am the person you are looking
-              for, feel free to reach me through email or my contact information
-              in my resume.
-            </p>
-            <p v-else>
-              Although I’m not looking for any new opportunities, my inbox is
-              always open. Whether you have a question, want to work together or
-              just want to say hi, I’ll try my best to get back to you!
-            </p>
-          </div>
-          <div>
-            <a href="mailto:josefinaestevez91@gmail.com">
-              <EnvelopeIcon /> Say Hello!
-            </a>
-            <a
-              v-if="isSeeking"
-              href="/resume/CV_2025.pdf"
-              download="CV Josefina 2025 - Software Engineer"
-              target="_blank"
-            >
-              <PaperClipIcon /> My Resume
-            </a>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-</template>
 <script setup>
 import { EnvelopeIcon, PaperClipIcon } from '@heroicons/vue/24/outline'
-const isSeeking = true
 </script>
+
+<template>
+  <section class="contact-grid" aria-labelledby="contact-title">
+    <div class="page-intro">
+      <p class="eyebrow">Barcelona, Spain</p>
+      <h1 id="contact-title">Get in touch</h1>
+      <p>
+        I’m interested in opportunities where I can build software, lead, and
+        help others learn. If you’d like to work together or just say hello,
+        drop me an email.
+      </p>
+      <div class="contact-actions">
+        <a class="primary-link" href="mailto:josefinaestevez91@gmail.com">
+          <EnvelopeIcon aria-hidden="true" class="size-5" /> Email me
+        </a>
+        <a
+          class="text-link"
+          href="/resume/CV_2025.pdf"
+          download="CV Josefina 2025 - Software Engineer"
+        >
+          <PaperClipIcon aria-hidden="true" class="size-5" /> Download CV
+        </a>
+      </div>
+    </div>
+    <figure class="contact-art">
+      <img src="/undraw_personal_email.svg" alt="" width="890" height="730" />
+    </figure>
+  </section>
+</template>
+
+<style scoped lang="scss">
+.contact-grid {
+  display: grid;
+  align-items: center;
+  gap: clamp(24px, 5vw, 64px);
+
+  @media (min-width: 760px) {
+    grid-template-columns: 1.15fr 1fr;
+  }
+}
+
+.page-intro {
+  margin-bottom: 0;
+}
+
+.contact-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  margin-top: 24px;
+}
+
+.contact-art {
+  display: grid;
+  justify-items: center;
+  padding: clamp(25px, 5vw, 52px);
+  border-radius: 7px;
+  background: var(--tint);
+
+  img {
+    width: 72%;
+    height: auto;
+  }
+}
+</style>

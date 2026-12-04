@@ -1,46 +1,66 @@
 <script setup>
-const props = defineProps({
+defineProps({
   careerDetails: {
     type: Object,
-    default() {
-      return {}
-    },
+    required: true,
   },
 })
 </script>
+
 <template>
-  <div
-    class="relative bg-white dark:bg-[#1c1c1c] border border-white hover:border-gray-600 dark:border-[#1c1c1c] dark:hover:border-white rounded shadow-lg mt-14 transition ease-out duration-300"
-  >
-    <div class="w-full absolute -top-10">
+  <article class="surface-card career-card">
+    <header class="career-heading">
       <img
         v-if="careerDetails.logo"
         :src="careerDetails.logo"
-        :alt="careerDetails.companyName"
-        class="w-20 rounded-full border mx-auto company-logo"
+        alt=""
+        width="48"
+        height="48"
+        loading="lazy"
       />
-    </div>
-    <div class="p-5">
-      <h3 v-html="careerDetails.companyName"></h3>
-      <h4 v-html="careerDetails.jobTitle"></h4>
-      <p class="duration">{{ careerDetails.location }}</p>
-      <p class="duration">{{ careerDetails.duration }}</p>
-      <ul class="mt-3">
-        <li v-for="item in careerDetails.jobScope" :key="item">
-          {{ item }}
-        </li>
-      </ul>
-      <p class="mt-3">
-        💻 Technologies: {{ careerDetails.techStack.join(', ') }}
-      </p>
-    </div>
-  </div>
+      <div>
+        <p class="eyebrow">{{ careerDetails.duration }}</p>
+        <h3 class="card-title mt-2" v-html="careerDetails.companyName"></h3>
+        <p v-if="careerDetails.jobTitle" class="mt-1 font-semibold">
+          {{ careerDetails.jobTitle }}
+        </p>
+        <p class="mt-1 text-sm text-[var(--muted)]">
+          {{ careerDetails.location }}
+        </p>
+      </div>
+    </header>
+    <ul class="my-4 list-disc space-y-2 pl-5 text-[var(--muted)]">
+      <li v-for="item in careerDetails.jobScope" :key="item">{{ item }}</li>
+    </ul>
+    <ul class="tech-list" aria-label="Technologies">
+      <li v-for="tech in careerDetails.techStack" :key="tech">{{ tech }}</li>
+    </ul>
+  </article>
 </template>
-<style scoped>
-.company-logo {
-  box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
-  width: 70px;
-  height: 70px;
-  border-color: #f8f9fa;
+
+<style scoped lang="scss">
+.career-card {
+  padding: clamp(16px, 3vw, 26px);
+}
+
+.career-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+
+  img {
+    flex-shrink: 0;
+    border-radius: 5px;
+  }
+
+  :deep(a) {
+    color: var(--plum);
+    text-decoration: underline;
+    text-underline-offset: 0.18em;
+
+    &:hover {
+      color: var(--plum-deep);
+    }
+  }
 }
 </style>

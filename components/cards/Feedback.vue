@@ -1,5 +1,4 @@
 <script setup lang="ts">
-import { defineProps } from 'vue'
 import type { FeedbackEntry, Author } from '~/types'
 
 defineProps({
@@ -7,6 +6,7 @@ defineProps({
     type: Object as () => FeedbackEntry,
     required: true,
   },
+  compact: Boolean,
 })
 
 function formatDate(date: Date): string {
@@ -14,40 +14,51 @@ function formatDate(date: Date): string {
     year: 'numeric',
     month: 'short',
     day: 'numeric',
+    timeZone: 'UTC',
   })
   return formatter.format(date)
 }
 
 function formatInitials(author: Author): string {
-  return `${author.firstName[0]}${author.lastName[0]}`
+  return `${author.firstName.trim()[0]}${author.lastName.trim()[0]}`
 }
 
 function formatName(author: Author): string {
-  return `${author.firstName} ${author.lastName}`
+  return `${author.firstName.trim()} ${author.lastName.trim()}`
 }
 </script>
 <template>
-  <div
-    class="p-8 hover:shadow-2xl relative bg-white dark:bg-[#1c1c1c] border border-white hover:border-gray-600 dark:border-[#1c1c1c] dark:hover:border-white rounded shadow-lg mt-14 transition ease-out duration-300"
-  >
-    <div class="flex items-center mb-6">
+  <figure class="surface-card p-5 sm:p-7">
+    <figcaption class="mb-5 flex items-center gap-3">
       <div
-        class="w-16 h-16 rounded-full bg-gray-300 flex items-center justify-center text-gray-600 text-2xl"
+        aria-hidden="true"
+        class="grid size-11 shrink-0 place-items-center rounded-full bg-[var(--tint)] font-serif text-[var(--plum)]"
       >
         {{ formatInitials(feedback.author) }}
       </div>
-      <div class="ml-4">
-        <h3 class="font-semibold text-xl text-gray-500">
+      <div>
+        <p class="card-title">
           {{ formatName(feedback.author) }}
-        </h3>
-        <p class="text-sm text-gray-500">
-          {{ feedback.author.role }} - {{ feedback.author.company }}
         </p>
-        <p class="text-xs text-gray-700 mt-1">
+        <p class="mt-1 text-sm text-[var(--muted)]">
+          {{ feedback.author.role }} · {{ feedback.author.company }}
+        </p>
+        <time
+          v-if="!compact"
+          class="eyebrow"
+          :datetime="feedback.givenAt.toISOString().slice(0, 10)"
+        >
           {{ formatDate(feedback.givenAt) }}
-        </p>
+        </time>
       </div>
-    </div>
-    <p class="text-gray-700 italic mb-4">"{{ feedback.feedback }}"</p>
-  </div>
+    </figcaption>
+    <blockquote class="whitespace-pre-line text-[var(--muted)]">
+      {{
+        (compact && feedback.excerpt
+          ? feedback.excerpt
+          : feedback.feedback
+        ).trim()
+      }}
+    </blockquote>
+  </figure>
 </template>

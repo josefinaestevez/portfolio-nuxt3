@@ -6,14 +6,20 @@
 
 A personal porfolio website built with Nuxt3 and tailwindCSS
 
+The homepage showcases selected work from NaNLABS / Machine & Folk, TIDAL,
+and Veyra, plus three excerpts from the Feedback page. The About and Projects
+pages provide the full career timeline and personal project list.
+
+All pages share the editorial palette, typography, navigation, and footer
+from `assets/css/tailwind.scss` and `layouts/default.vue`. Project descriptions
+and links are visible on both touch and desktop.
+
 ## Technologies used
 
 - [Nuxt 3](https://v3.nuxtjs.org/)
 - [TailwindCSS](https://tailwindcss.com/)
 - [Heroicons](https://vue-hero-icons.netlify.app/)
-- [Headlessui/vue](https://headlessui.dev/)
 - [Eslint](https://eslint.org/)
-- [GSAP](https://greensock.com/docs/v3/GSAP)
 - [SASS](https://sass-lang.com/)
 
 ## Build Setup
