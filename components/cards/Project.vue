@@ -1,4 +1,6 @@
 <script setup>
+const publicPath = usePublicPath()
+
 defineProps({
   projectDetails: {
     type: Object,
@@ -11,7 +13,7 @@ defineProps({
   <article class="surface-card project-card">
     <img
       class="project-image"
-      :src="projectDetails.imageUrl"
+      :src="publicPath(projectDetails.imageUrl)"
       alt=""
       width="535"
       height="261"

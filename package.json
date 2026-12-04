@@ -3,11 +3,12 @@
   "name": "josefinaestevez-porfolio",
   "author": {
     "name": "Josefina Estevez",
-    "url": "https://josefinaestevez.netlify.app/"
+    "url": "https://josefinaestevez.github.io/portfolio-nuxt3/"
   },
   "scripts": {
     "dev": "nuxi dev",
     "build": "nuxi build",
+    "generate": "nuxi generate",
     "start": "node .output/server/index.mjs",
     "lint": "eslint --ext \".ts,.js,.vue\" --ignore-path .gitignore .",
     "format": "prettier --write ."

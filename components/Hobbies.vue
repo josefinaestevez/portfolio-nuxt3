@@ -1,4 +1,6 @@
 <script setup>
+const publicPath = usePublicPath()
+
 defineProps({
   hobbies: {
     type: Array,
@@ -17,8 +19,8 @@ defineProps({
         class="surface-card hobby-card"
       >
         <div
-          :class="hobby.classBg"
           class="hobby-art bg-cover bg-center"
+          :style="{ backgroundImage: `url('${publicPath(hobby.image)}')` }"
           aria-hidden="true"
         ></div>
         <div class="p-4">

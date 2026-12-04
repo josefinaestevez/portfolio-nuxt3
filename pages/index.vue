@@ -1,6 +1,7 @@
 <script setup>
 import { feedback } from '~/data/feedback'
 
+const publicPath = usePublicPath()
 const selectedFeedback = feedback.filter((entry) => entry.excerpt)
 const { siteUrl } = useRuntimeConfig().public
 const jsonLd = {
@@ -61,7 +62,7 @@ definePageMeta({
       </div>
       <figure class="hero-art">
         <img
-          src="/smokey-background.webp"
+          :src="publicPath('/smokey-background.webp')"
           width="1150"
           height="767"
           alt=""
@@ -173,7 +174,7 @@ definePageMeta({
         <article class="surface-card work-card">
           <div class="card-art">
             <img
-              src="/projects/veyra.webp"
+              :src="publicPath('/projects/veyra.webp')"
               width="1280"
               height="720"
               alt="Veyra tarot reading interface"

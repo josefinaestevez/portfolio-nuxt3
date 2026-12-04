@@ -3,17 +3,17 @@ const hobbies = [
   {
     title: 'Music',
     text: 'DJing and studying music production are my creative outlets, where I experiment with beats and sounds.',
-    classBg: 'bg-music',
+    image: '/hobbies/music.webp',
   },
   {
     title: 'Tarot & Astrology',
     text: 'Using tarot and astrology as tools for reflection, and building side projects around them, like Veyra and Phase.',
-    classBg: 'bg-tarot',
+    image: '/hobbies/tarot-astrology.webp',
   },
   {
     title: 'Travel',
     text: 'Exploring new places, cultures, and cuisines is my favorite way to recharge and gain new perspectives.',
-    classBg: 'bg-travel',
+    image: '/hobbies/travel.jpg',
   },
 ]
 
@@ -123,14 +123,6 @@ const timeline = [
     ],
   },
 ]
-useHead({
-  meta: [
-    {
-      property: 'og:url',
-      content: `${useRuntimeConfig().public.siteUrl}/about`,
-    },
-  ],
-})
 </script>
 <template>
   <NuxtLayout name="default">

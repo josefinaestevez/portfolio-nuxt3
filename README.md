@@ -1,5 +1,5 @@
 <div>
-    <img src="https://josefinaestevez.netlify.app/favicon-bw.png" alt="favicon" width="100"/>
+    <img src="public/favicon-bw.png" alt="favicon" width="100"/>
 </div>
 
 # Personal Portfolio Website
@@ -39,7 +39,17 @@ $ npm run start
 
 ## Deployment
 
-[![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://www.netlify.com/)
+The portfolio is published at
+[josefinaestevez.github.io/portfolio-nuxt3](https://josefinaestevez.github.io/portfolio-nuxt3/).
+It has no server endpoints, so GitHub Pages can serve all six pages from the
+public repository on GitHub Free. The [Pages workflow](.github/workflows/pages.yml)
+builds the site on pull requests and publishes `.output/public` from `master`.
+
+To generate the same output locally:
+
+```bash
+NUXT_APP_BASE_URL=/portfolio-nuxt3/ npm run generate
+```
 
 ## Tools, Resources and References
 

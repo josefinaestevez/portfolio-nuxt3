@@ -110,10 +110,6 @@ useHead({
       property: 'og:site_name',
       content: 'Web Developer Portfolio | Skills',
     },
-    {
-      property: 'og:url',
-      content: `${useRuntimeConfig().public.siteUrl}/skills`,
-    },
   ],
 })
 </script>

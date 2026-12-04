@@ -10,13 +10,6 @@ module.exports = {
   theme: {
     extend: {
       // TODO: find better images
-      backgroundImage: {
-        music: "url('/hobbies/music.webp')",
-        travel: "url('/hobbies/travel.jpg')",
-        tarot: "url('/hobbies/tarot-astrology.webp')",
-        veggie: "url('/hobbies/veggie.jpeg')",
-        family: "url('/hobbies/family.webp')",
-      },
       minWidth: {
         sm: '20rem',
         md: '28rem',

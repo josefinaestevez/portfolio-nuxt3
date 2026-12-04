@@ -1,7 +1,11 @@
+<script setup>
+const publicPath = usePublicPath()
+</script>
+
 <template>
   <figure class="surface-card profile">
     <img
-      src="/profile-pics/profile.jpg"
+      :src="publicPath('/profile-pics/profile.jpg')"
       width="700"
       height="700"
       alt="Josefina Estevez"

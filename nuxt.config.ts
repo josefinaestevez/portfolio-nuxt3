@@ -1,7 +1,9 @@
 import { defineNuxtConfig } from 'nuxt/config'
 
-const SITE_URL =
-  process.env.NUXT_PUBLIC_SITE_URL || 'https://josefinaestevez.netlify.app'
+const SITE_URL = (
+  process.env.NUXT_PUBLIC_SITE_URL ||
+  'https://josefinaestevez.github.io/portfolio-nuxt3'
+).replace(/\/+$/, '')
 
 // https://v3.nuxtjs.org/docs/directory-structure/nuxt.config
 export default defineNuxtConfig({
@@ -34,10 +36,6 @@ export default defineNuxtConfig({
           content: 'Web Developer Portfolio | Josefina Estevez',
         },
         {
-          property: 'og:url',
-          content: `${SITE_URL}/`,
-        },
-        {
           property: 'og:title',
           content: 'Web Developer Portfolio | Josefina Estevez',
         },
@@ -57,7 +55,6 @@ export default defineNuxtConfig({
         //   content: "CpKqeACrIS7JLwdilAnMgoDicJnoBaNmupPoq6fUtFs",
         // },
       ],
-      link: [{ rel: 'icon', href: '/favicon-bw.png' }],
     },
   },
 
@@ -69,6 +66,15 @@ export default defineNuxtConfig({
 
   build: {
     transpile: ['@heroicons/vue'],
+  },
+
+  nitro: {
+    prerender: {
+      // The public links include the Pages base path, but the artifact is relative to that path.
+      crawlLinks: false,
+      failOnError: true,
+      routes: ['/', '/about', '/contact', '/feedback', '/projects', '/skills'],
+    },
   },
 
   runtimeConfig: {
