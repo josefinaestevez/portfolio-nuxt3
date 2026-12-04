@@ -1,4 +1,6 @@
 <script setup>
+const publicPath = usePublicPath()
+
 defineProps({
   skillSet: {
     type: Array,
@@ -17,7 +19,7 @@ defineProps({
     <ul class="skill-grid">
       <li v-for="skill in skillSet" :key="skill.name" class="surface-card">
         <img
-          :src="skill.imgUrl"
+          :src="publicPath(skill.imgUrl)"
           alt=""
           :width="skill.width"
           :height="skill.height"

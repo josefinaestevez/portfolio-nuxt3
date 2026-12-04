@@ -10,10 +10,6 @@ useHead({
       property: 'og:site_name',
       content: 'Web Developer Portfolio | Contact',
     },
-    {
-      property: 'og:url',
-      content: `${useRuntimeConfig().public.siteUrl}/contact`,
-    },
   ],
 })
 </script>

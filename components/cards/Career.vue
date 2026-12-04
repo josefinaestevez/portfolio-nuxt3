@@ -1,4 +1,6 @@
 <script setup>
+const publicPath = usePublicPath()
+
 defineProps({
   careerDetails: {
     type: Object,
@@ -12,7 +14,7 @@ defineProps({
     <header class="career-heading">
       <img
         v-if="careerDetails.logo"
-        :src="careerDetails.logo"
+        :src="publicPath(careerDetails.logo)"
         alt=""
         width="48"
         height="48"

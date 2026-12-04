@@ -72,10 +72,6 @@ useHead({
       property: 'og:site_name',
       content: 'Web Developer Portfolio | Personal Projects',
     },
-    {
-      property: 'og:url',
-      content: `${useRuntimeConfig().public.siteUrl}/projects`,
-    },
   ],
 })
 </script>

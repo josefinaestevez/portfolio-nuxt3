@@ -1,5 +1,7 @@
 <script setup>
 import { EnvelopeIcon, PaperClipIcon } from '@heroicons/vue/24/outline'
+
+const publicPath = usePublicPath()
 </script>
 
 <template>
@@ -18,7 +20,7 @@ import { EnvelopeIcon, PaperClipIcon } from '@heroicons/vue/24/outline'
         </a>
         <a
           class="text-link"
-          href="/resume/CV_2025.pdf"
+          :href="publicPath('/resume/CV_2025.pdf')"
           download="CV Josefina 2025 - Software Engineer"
         >
           <PaperClipIcon aria-hidden="true" class="size-5" /> Download CV
@@ -26,7 +28,12 @@ import { EnvelopeIcon, PaperClipIcon } from '@heroicons/vue/24/outline'
       </div>
     </div>
     <figure class="contact-art">
-      <img src="/undraw_personal_email.svg" alt="" width="890" height="730" />
+      <img
+        :src="publicPath('/undraw_personal_email.svg')"
+        alt=""
+        width="890"
+        height="730"
+      />
     </figure>
   </section>
 </template>

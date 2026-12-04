@@ -1,35 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-	<urlset xmlns="http://www.google.com/schemas/sitemap/0.9" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.sitemaps.org/schemas/sitemap/0.9 http://www.sitemaps.org/schemas/sitemap/0.9/sitemap.xsd">
-		<url>
-			<loc>https://josefinaestevez.netlify.app/</loc>
-			<changefreq>yearly</changefreq>
-			<priority>1.0</priority>
-		</url>
-
-		<url>
-			<loc>https://josefinaestevez.netlify.app/about</loc>
-			<changefreq>yearly</changefreq>
-			<priority>0.8</priority>
-		</url>
-
-		<url>
-			<loc>https://josefinaestevez.netlify.app/skills</loc>
-			<changefreq>yearly</changefreq>
-		</url>
-
-		<!-- <url>
-			<loc>https://josefinaestevez.netlify.app/projects</loc>
-			<changefreq>monthly</changefreq>
-		</url>
-
-		<url>
-			<loc>https://josefinaestevez.netlify.app/feedback</loc>
-			<changefreq>yearly</changefreq>
-		</url> -->
-
-		<url>
-			<loc>https://josefinaestevez.netlify.app/contact</loc>
-			<changefreq>never</changefreq>
-		</url>
-	</urlset>
-
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/</loc>
+  </url>
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/about/</loc>
+  </url>
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/contact/</loc>
+  </url>
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/feedback/</loc>
+  </url>
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/projects/</loc>
+  </url>
+  <url>
+    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/skills/</loc>
+  </url>
+</urlset>

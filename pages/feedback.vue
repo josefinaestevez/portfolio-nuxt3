@@ -12,10 +12,6 @@ useHead({
       property: 'og:site_name',
       content: 'Web Developer Portfolio | Feedback',
     },
-    {
-      property: 'og:url',
-      content: `${useRuntimeConfig().public.siteUrl}/feedback`,
-    },
   ],
 })
 </script>
