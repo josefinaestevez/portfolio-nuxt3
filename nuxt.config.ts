@@ -2,7 +2,7 @@ import { defineNuxtConfig } from 'nuxt/config'
 
 const SITE_URL = (
   process.env.NUXT_PUBLIC_SITE_URL ||
-  'https://josefinaestevez.github.io/portfolio-nuxt3'
+  'https://josefinaestevez.github.io/work-portfolio'
 ).replace(/\/+$/, '')
 
 // https://v3.nuxtjs.org/docs/directory-structure/nuxt.config

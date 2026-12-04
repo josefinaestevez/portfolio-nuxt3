@@ -1,21 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/</loc>
   </url>
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/about/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/about/</loc>
   </url>
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/contact/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/contact/</loc>
   </url>
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/feedback/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/feedback/</loc>
   </url>
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/projects/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/projects/</loc>
   </url>
   <url>
-    <loc>https://josefinaestevez.github.io/portfolio-nuxt3/skills/</loc>
+    <loc>https://josefinaestevez.github.io/work-portfolio/skills/</loc>
   </url>
 </urlset>

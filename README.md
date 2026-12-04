@@ -40,7 +40,7 @@ $ npm run start
 ## Deployment
 
 The portfolio is published at
-[josefinaestevez.github.io/portfolio-nuxt3](https://josefinaestevez.github.io/portfolio-nuxt3/).
+[josefinaestevez.github.io/work-portfolio](https://josefinaestevez.github.io/work-portfolio/).
 It has no server endpoints, so GitHub Pages can serve all six pages from the
 public repository on GitHub Free. The [Pages workflow](.github/workflows/pages.yml)
 builds the site on pull requests and publishes `.output/public` from `master`.
@@ -48,7 +48,7 @@ builds the site on pull requests and publishes `.output/public` from `master`.
 To generate the same output locally:
 
 ```bash
-NUXT_APP_BASE_URL=/portfolio-nuxt3/ npm run generate
+NUXT_APP_BASE_URL=/work-portfolio/ npm run generate
 ```
 
 ## Tools, Resources and References

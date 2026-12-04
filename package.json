@@ -3,7 +3,7 @@
   "name": "josefinaestevez-porfolio",
   "author": {
     "name": "Josefina Estevez",
-    "url": "https://josefinaestevez.github.io/portfolio-nuxt3/"
+    "url": "https://josefinaestevez.github.io/work-portfolio/"
   },
   "scripts": {
     "dev": "nuxi dev",
