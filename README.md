@@ -45,6 +45,10 @@ It has no server endpoints, so GitHub Pages can serve all six pages from the
 public repository on GitHub Free. The [Pages workflow](.github/workflows/pages.yml)
 builds the site on pull requests and publishes `.output/public` from `master`.
 
+The old Netlify URL remains available for permanent redirects. Netlify
+publishes only [`netlify-redirects/`](netlify-redirects/) and skips deployments
+when the redirect configuration and files have not changed.
+
 To generate the same output locally:
 
 ```bash
