@@ -1,10 +1,7 @@
 <script setup>
 const projects = [
   {
-    isReverse: false,
-    title: 'VEYRA',
-    titleColor: 'text-white',
-    filterColor: 'bg-slate-900 bg-opacity-60',
+    title: 'Veyra',
     imageUrl: '/projects/veyra.webp',
     description:
       'A bilingual (EN/ES) tarot app for self-reflection: guided three-card readings, AI-suggested reflection questions, and a personal reading journal with sign-in.',
@@ -16,14 +13,10 @@ const projects = [
       'Gemini API',
       'Tailwind CSS',
     ],
-    isUrl: true,
     urlLink: 'https://veyra-one.vercel.app/',
   },
   {
-    isReverse: true,
-    title: 'PHASE (MVP)',
-    titleColor: 'text-white',
-    filterColor: 'bg-slate-900 bg-opacity-60',
+    title: 'Phase (MVP)',
     imageUrl: '/projects/phase.webp',
     description:
       'An astrology reflection app that calculates the planetary transits active in your birth chart today, using real ephemeris calculations and plain-language explanations.',
@@ -35,14 +28,10 @@ const projects = [
       'OpenStreetMap geocoding',
       'Tailwind CSS',
     ],
-    isUrl: true,
     urlLink: 'https://phase-sandy.vercel.app/',
   },
   {
-    isReverse: false,
     title: 'JOCHI',
-    titleColor: 'text-white',
-    filterColor: 'bg-slate-900 bg-opacity-60',
     imageUrl: '/projects/jochi.webp',
     description:
       'Portfolio and booking site for my DJ/producer project: mixes with an embedded SoundCloud player, live event listings pulled from Resident Advisor, photo gallery, and press kit.',
@@ -54,14 +43,10 @@ const projects = [
       'RA GraphQL API',
       'SoundCloud embeds',
     ],
-    isUrl: true,
     urlLink: 'https://jochimusica.netlify.app/',
   },
   {
-    isReverse: true,
-    title: 'NEPTU GOODS',
-    titleColor: 'text-white',
-    filterColor: 'bg-slate-900 bg-opacity-60',
+    title: 'Neptu Goods',
     imageUrl: '/projects/neptu-goods.webp',
     description:
       'Co-founded a sustainable streetwear brand, offering high-quality, ethically made essentials.',
@@ -73,7 +58,6 @@ const projects = [
       'Accounting and financial operations',
       'Copywriting',
     ],
-    isUrl: true,
     urlLink: 'https://neptugoods.com/',
   },
 ]

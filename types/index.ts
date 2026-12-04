@@ -8,5 +8,6 @@ export type Author = {
 export type FeedbackEntry = {
   author: Author
   feedback: string
+  excerpt?: string
   givenAt: Date
 }

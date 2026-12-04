@@ -1,44 +1,46 @@
 <template>
-  <section class="profile">
-    <div class="w-48 mx-auto lg:ml-0">
-      <img
-        src="/profile-pics/profile.jpg"
-        width="350"
-        height="350"
-        alt="profile image"
-        loading="lazy"
-        class="rounded-lg"
-      />
-    </div>
-    <article class="mt-3">
-      <h1>Josefina Estevez</h1>
-      <p class="text-center lg:text-left">Senior Software Engineer</p>
-
-      <div class="profile-social-icons">
-        <a
-          href="https://www.linkedin.com/in/josefinaestevez/"
-          aria-label="Linkden"
-          target="blank"
-        >
-          <IconsLinkedInIcon />
-        </a>
-
-        <a
-          href="https://github.com/josefinaestevez"
-          aria-label="Github"
-          target="blank"
-        >
-          <IconsGithubIcon />
-        </a>
-
-        <a
-          href="https://www.instagram.com/jochi.estevez/"
-          aria-label="Instagram"
-          target="blank"
-        >
-          <IconsInstaIcon />
-        </a>
-      </div>
-    </article>
-  </section>
+  <figure class="surface-card profile">
+    <img
+      src="/profile-pics/profile.jpg"
+      width="700"
+      height="700"
+      alt="Josefina Estevez"
+    />
+    <figcaption>
+      <p>Josefina Estevez</p>
+      <span class="eyebrow">Senior Software Engineer</span>
+    </figcaption>
+  </figure>
 </template>
+
+<style scoped lang="scss">
+.profile {
+  width: min(100%, 280px);
+  padding: 12px;
+
+  img {
+    width: 100%;
+    height: auto;
+    border-radius: 4px;
+  }
+
+  figcaption {
+    padding: 10px 4px 4px;
+  }
+
+  @media (max-width: 759px) {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    width: fit-content;
+
+    img {
+      width: 64px;
+    }
+
+    figcaption {
+      padding: 0;
+    }
+  }
+}
+</style>
